@@ -1,0 +1,14 @@
+﻿# Node & build
+node_modules
+build
+.DS_Store
+
+# environment / keys
+.env
+backend/*.json
+backend/*.key
+backend/tmp
+*.log
+
+# editor
+.vscode
